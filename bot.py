@@ -25,16 +25,17 @@ from telethon.tl.functions.account import GetPasswordRequest
 # ================= CONFIGURATION =================
 API_ID = "31531102"
 API_HASH = "c30417fc2763180509f35a3f23dfbca2"
-BOT_TOKEN = ":8825748402:AAGKzvLm54YxwYI3UXqDjhubZA5KPEhP4YA"
-ADMIN_ID = 8840571320
+BOT_TOKEN = "8885127171:AAF5rACXijUw54DBClpwCe17nkOjFG-0WCQ"
+ADMIN_ID = 5155856967
 
 # CHANNELS
-LOG_CHANNEL_ID = -1005618937296
+LOG_CHANNEL_ID = -1005618937296 1005993642655
 CHECK_CHANNELS = [
     "@idsellingbotchannel"
 ]
 JOIN_URLS = [
-    "https://t.me/idsellingbotchannelr"
+    "https://t.me/idsellingbotchannel"
+    "https://t.me/modibotchannel"
 ]
 # LINKS & MEDIA
 TERMS_URL = "https://t.me/idsellingbotchannel"
