@@ -214,7 +214,7 @@ def setup_db():
     cur.execute("INSERT OR IGNORE INTO settings (key, value) VALUES ('usdt_rate', '94.0')")
     cur.execute("INSERT OR IGNORE INTO settings (key, value) VALUES ('ref_percent', '3.0')")
     cur.execute("INSERT OR IGNORE INTO settings (key, value) VALUES ('upi_revenue', '0')")
-    cur.execute("INSERT OR IGNORE INTO settings (key, value) VALUES ('support_url', 'https://t.me/BOTMAKERGARVIT')")
+    cur.execute("INSERT OR IGNORE INTO settings (key, value) VALUES ('support_url', 'https://t.me/Ernrjrhrf')")
 
     # Insert default premium emoji IDs if not exists
     default_emojis = [
